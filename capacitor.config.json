@@ -1,0 +1,7 @@
+{
+  "appId": "id.musikbebas.app",
+  "appName": "Musik Bebas",
+  "webDir": "www",
+  "server": { "androidScheme": "https" },
+  "plugins": { "CapacitorHttp": { "enabled": true } }
+}
